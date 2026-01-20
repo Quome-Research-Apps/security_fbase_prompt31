@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "album-art-1",
+      "description": "Abstract colorful waves",
+      "imageUrl": "https://images.unsplash.com/photo-1605721911519-3dfeb3be25e7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxhYnN0cmFjdCUyMGFydHxlbnwwfHx8fDE3Njg3NjgxNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract art"
+    },
+    {
+      "id": "album-art-2",
+      "description": "Monochrome mountain landscape",
+      "imageUrl": "https://images.unsplash.com/photo-1613075019881-f475574c236a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtb3VudGFpbiUyMGxhbmRzY2FwZXxlbnwwfHx8fDE3Njg4MDk5OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain landscape"
+    },
+    {
+      "id": "album-art-3",
+      "description": "Neon city street at night",
+      "imageUrl": "https://images.unsplash.com/photo-1514439827219-9137a0b99245?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuZW9uJTIwY2l0eXxlbnwwfHx8fDE3Njg4NzAwMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neon city"
+    },
+    {
+      "id": "album-art-4",
+      "description": "Retro cassette tape",
+      "imageUrl": "https://images.unsplash.com/photo-1589128995173-e1cd084b3db9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjYXNzZXR0ZSUyMHRhcGV8ZW58MHx8fHwxNzY4ODM3ODg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cassette tape"
+    },
+    {
+      "id": "album-art-5",
+      "description": "Minimalist geometric pattern",
+      "imageUrl": "https://images.unsplash.com/photo-1557411732-1797a9171fcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxnZW9tZXRyaWMlMjBwYXR0ZXJufGVufDB8fHx8MTc2ODgwMjQwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "geometric pattern"
+    },
+    {
+      "id": "album-art-6",
+      "description": "Forest path in the morning mist",
+      "imageUrl": "https://images.unsplash.com/photo-1605196560547-b2f7281b7355?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmb3Jlc3QlMjBwYXRofGVufDB8fHx8MTc2ODc5NDY3Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "forest path"
+    },
+    {
+      "id": "artist-1",
+      "description": "Portrait of a female musician with a guitar",
+      "imageUrl": "https://images.unsplash.com/photo-1728767595276-36f20d5fea56?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxtdXNpY2lhbiUyMGd1aXRhcnxlbnwwfHx8fDE3Njg4NTAxMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "musician guitar"
+    },
+    {
+      "id": "artist-2",
+      "description": "Male singer performing on stage",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1566531872757-263f79c3ff9c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzaW5nZXIlMjBzdGFnZXxlbnwwfHx8fDE3Njg4NzAwMzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "singer stage"
+    },
+    {
+      "id": "artist-3",
+      "description": "DJ at a turntable",
+      "imageUrl": "https://images.unsplash.com/photo-1709734745570-0e621a8f5eef?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxESiUyMHR1cm50YWJsZXxlbnwwfHx8fDE3Njg4NTEyNjR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "DJ turntable"
+    }
+  ]
 }
